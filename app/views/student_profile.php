@@ -335,7 +335,7 @@
                         </defs>
                     </svg>
                 </div>
-                <div class="word">SABINA
+                <div class="word">JUSTINE
                     <span>ACCESS CONTROL SYSTEM</span>
                 </div>
             </div>

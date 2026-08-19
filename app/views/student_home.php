@@ -440,7 +440,7 @@
                         </defs>
                     </svg>
                 </div>
-                <div class="word">SABINA
+                <div class="word">JUSTINE
                     <span>ACCESS CONTROL SYSTEM</span>
                 </div>
             </div>
@@ -487,7 +487,7 @@
                 </div>
                 <div class="body">
                     <div class="kicker">ACCESS TERMINAL</div>
-                    <h2>Sabina Student Portal</h2>
+                    <h2>Justine Student Portal</h2>
                     <p class="desc">
                         This gate is guarded by <code>StudentMiddleware</code>.
                         Enter the access PIN to unlock the protected profile page.

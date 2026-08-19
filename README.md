@@ -1,4 +1,4 @@
-# Sabina Student Portal — LavaLust Lab Activity
+# Justine Student Portal — LavaLust Lab Activity
 
 A Student Information Page built with the **LavaLust PHP framework**,
 covering **routing → middleware → controller → view**, per *Laboratory
@@ -71,11 +71,11 @@ Open `app/controllers/StudentController.php` → `profile()` and edit the
 ```php
 $student = [
     'student_id'  => 'MCC2024-00050',
-    'name'        => 'Sabina Rheazel B. Elumba',
+    'name'        => 'Justine Rheazel B. Elumba',
     'course'      => 'BS Information Technology',
     'year'        => '3rd Year',
     'section'     => '3F1',
-    'email'       => 'sabinarheazelelumba@gmail.com',
+    'email'       => 'justinerheazelelumba@gmail.com',
 
     // optional — uncomment any of these to show them on the profile card
     // 'address'     => 'City, Province, Philippines',
@@ -120,7 +120,7 @@ root to the `public/` folder.
 cd path/to/LavaLust
 git init
 git add .
-git commit -m "Initial commit: Sabina Student Portal"
+git commit -m "Initial commit: Justine Student Portal"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main

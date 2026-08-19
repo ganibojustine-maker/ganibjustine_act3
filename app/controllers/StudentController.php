@@ -26,7 +26,7 @@ class StudentController extends Controller
     public function index()
     {
         $data = [
-            'page_title' => 'Sabina Student Portal',
+            'page_title' => 'Justine Student Portal',
             'unlocked'   => !empty($_SESSION['portal_unlocked']),
             'message'    => $_SESSION['access_message'] ?? null,
         ];
